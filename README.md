@@ -1,4 +1,4 @@
-<img src="assets/banner.png" alt="Juita Eiysah" width="100%">
+<img src="assets/banner-pink.png" alt="Juita Eiysah" width="100%">
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&pause=1200&color=D4577F&center=true&vCenter=true&width=620&lines=%3E+hi%2C+I'm+Juita+Eiysah;%3E+Information+Technology+undergraduate+%40+UTHM;%3E+web+development+%C2%B7+databases+%C2%B7+UI%2FUX" alt="typing intro">
