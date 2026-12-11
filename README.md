@@ -30,3 +30,7 @@ I'm doing a degree in Information Technology at UTHM. Most of what I make is for
 ### Right now
 
 Getting ready for my FYP viva.
+
+### Find me
+<a href="https://juita-eiysah.github.io"><img src="https://img.shields.io/badge/Portfolio-802640?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio"></a>
+<a href="https://www.linkedin.com/in/juita-eiysah-627360297/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
