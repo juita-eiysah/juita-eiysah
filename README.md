@@ -1,31 +1,9 @@
-<h1 align="center">Hi, I'm Juita 👋</h1>
-<p align="center">Computer Science student at <b>UTHM (FSKTM)</b> · building web systems with Laravel</p>
+## Juita Eiysah binti Suhaini
 
----
+Hi, I'm Juita. I study Computer Science at UTHM and I mostly build web systems with Laravel and PHP.
 
-### 🍪 Featured project — Alleeya Cookies
+My final year project is a system for Alleeya Cookies, a small home bakery that sells Raya cookies. Customers can order online, and the owner manages payments, baking, stock and sales from the admin side. You can see it at [alleeyacookies.com](https://alleeyacookies.com).
 
-A customer and stock management system for a home-based Raya cookie business, built as my Final Year Project.
+I usually work with Laravel, PHP, MySQL, HTML, CSS, JavaScript and Git.
 
-**Live:** [alleeyacookies.com](https://alleeyacookies.com)
-
-- 🛒 Online shop in English and Bahasa Melayu, with cart, checkout, delivery or pickup
-- 💳 Payment verification, order tracking and email notifications
-- 📦 Pre-orders, baking schedule, quality control and batch traceability
-- 🧾 Raw materials, suppliers, purchase orders, recipes and costing
-- 📊 Sales report, demand forecast, wastage and finance reports
-
-### 🛠️ Tech I use
-
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat&logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
-
-### 🌱 Right now
-
-- Finishing my FYP and getting ready for the viva
-- Learning more about deploying and looking after a live website
+These days I'm busy getting ready for my FYP viva.
