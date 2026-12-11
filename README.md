@@ -1,9 +1,32 @@
-## Juita Eiysah binti Suhaini
+<img src="assets/banner.png" alt="Juita Eiysah" width="100%">
 
-Hi, I'm Juita. I'm doing a degree in Information Technology at UTHM and I mostly build web systems with Laravel and PHP.
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=22&pause=1400&color=802640&center=true&vCenter=true&width=560&lines=Hi%2C+I'm+Juita;Information+Technology+student+at+UTHM;I+like+building+web+systems+with+Laravel" alt="Hi, I'm Juita">
+</p>
 
-My final year project is a system for Alleeya Cookies, a small home bakery that sells Raya cookies. Customers can order online, and the owner manages payments, baking, stock and sales from the admin side. You can see it at [alleeyacookies.com](https://alleeyacookies.com).
+I'm doing a degree in Information Technology at UTHM. Most of what I make is for the web, usually with Laravel and PHP, and I like it best when it ends up being used by real people.
 
-I usually work with Laravel, PHP, MySQL, HTML, CSS, JavaScript and Git.
+### What I use
 
-These days I'm busy getting ready for my FYP viva.
+<p>
+  <img src="https://skillicons.dev/icons?i=laravel,php,mysql,html,css,js,git,vscode" alt="Laravel, PHP, MySQL, HTML, CSS, JavaScript, Git, VS Code">
+</p>
+
+### My final year project
+
+<table>
+  <tr>
+    <td width="52%">
+      <a href="https://alleeyacookies.com"><img src="assets/alleeya-home.jpg" alt="Alleeya Cookies website"></a>
+    </td>
+    <td>
+      <b><a href="https://alleeyacookies.com">Alleeya Cookies</a></b><br><br>
+      A web system for a small home bakery that sells Raya cookies. Customers order online in English or Malay, and the owner handles payments, baking, stock and sales reports from the admin side.<br><br>
+      It's live, so feel free to have a look.
+    </td>
+  </tr>
+</table>
+
+### Right now
+
+Getting ready for my FYP viva.
