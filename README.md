@@ -14,6 +14,10 @@
 
 <img src="assets/about.png" alt="const juita = { role: IT undergraduate @ UTHM, focus: web development, databases, UI/UX, stack: Laravel, PHP, MySQL }" width="640">
 
+### `>` my_journey
+
+<img src="assets/journey.png" alt="Education: Bachelor of IT (Hons), UTHM, 2025 to present, CGPA 3.91; Diploma in IT, UTHM, 2022 to 2025, First Class. Experience: Freelance Designer, 2025 to present; IT Intern at MBIP, Jul 2024 to Jan 2025. Activities: Top Coders 2026, BDD and SULAM." width="100%">
+
 ### `>` tech_stack
 
 <p><img src="https://skillicons.dev/icons?i=laravel,php,mysql,js,html,css,bootstrap,flutter,dart,firebase,git,vscode&theme=light&perline=12" alt="Laravel, PHP, MySQL, JavaScript, HTML, CSS, Bootstrap, Flutter, Dart, Firebase, Git, VS Code"></p>
@@ -39,3 +43,11 @@ $ juita --status
 > building Alleeya Cookies (final year project)
 > open to internships & junior web developer roles
 ```
+
+### `>` github_stats
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=juita-eiysah&background=FFF7FA&border=F8CFDD&stroke=F8CFDD&ring=F28CAD&fire=D4577F&currStreakNum=4A2F3A&sideNums=4A2F3A&currStreakLabel=D4577F&sideLabels=93788A&dates=93788A" alt="GitHub streak stats">
+</p>
+
+<img src="assets/footer.png" alt="thanks for stopping by" width="100%">
