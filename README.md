@@ -22,7 +22,7 @@
 
 <p><img src="https://skillicons.dev/icons?i=laravel,php,mysql,js,html,css,bootstrap,flutter,dart,firebase,git,vscode&theme=light&perline=12" alt="Laravel, PHP, MySQL, JavaScript, HTML, CSS, Bootstrap, Flutter, Dart, Firebase, Git, VS Code"></p>
 
-### `>` featured_project
+### `>` featured_projects
 
 <table>
 <tr>
@@ -32,6 +32,33 @@
 <sub>Final Year Project · Laravel + MySQL</sub><br><br>
 A web-based system for managing customer orders and products for a cookie business, with admin functions for products, stock and orders.<br><br>
 <a href="https://alleeyacookies.com"><img src="https://img.shields.io/badge/view_live_site-f28cad?style=flat-square" alt="View live site"></a>
+</td>
+</tr>
+<tr>
+<td width="52%"><a href="https://juita-eiysah.github.io/little-lull/"><img src="assets/little-lull.jpg" alt="Little Lull, two characters sitting on a beach at sunset"></a></td>
+<td>
+<b><a href="https://juita-eiysah.github.io/little-lull/">Little Lull</a></b><br>
+<sub>Personal Project · 3D browser game</sub><br><br>
+A cozy 3D island game. Design a character, build and decorate an island, meet neighbours and animals, and unwind by the sea.<br><br>
+<a href="https://juita-eiysah.github.io/little-lull/"><img src="https://img.shields.io/badge/play_game-f28cad?style=flat-square" alt="Play game"></a>
+</td>
+</tr>
+<tr>
+<td width="52%"><a href="https://juita-eiysah.github.io/pixel-pinyin/"><img src="assets/pixel-pinyin.jpg" alt="Pixel Pinyin, a pixel-art Mandarin learning app"></a></td>
+<td>
+<b><a href="https://juita-eiysah.github.io/pixel-pinyin/">Pixel Pinyin</a></b><br>
+<sub>Personal Project · Web app</sub><br><br>
+A pixel-art app for Malay and English speakers learning Mandarin, with 816 words, audio, writing practice, dialogues and quizzes.<br><br>
+<a href="https://juita-eiysah.github.io/pixel-pinyin/"><img src="https://img.shields.io/badge/open_app-f28cad?style=flat-square" alt="Open app"></a>
+</td>
+</tr>
+<tr>
+<td width="52%"><a href="https://juita-eiysah.github.io/senja-atelier/"><img src="assets/senja-atelier.jpg" alt="Senja Atelier homepage"></a></td>
+<td>
+<b><a href="https://juita-eiysah.github.io/senja-atelier/">Senja Atelier</a></b><br>
+<sub>Personal Project · Demo store</sub><br><br>
+A concept online clothing boutique. Browse and turn each piece, shop full looks and fill a bag. Names and prices are for demo.<br><br>
+<a href="https://juita-eiysah.github.io/senja-atelier/"><img src="https://img.shields.io/badge/view_site-f28cad?style=flat-square" alt="View site"></a>
 </td>
 </tr>
 </table>
